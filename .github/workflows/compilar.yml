@@ -56,7 +56,7 @@ jobs:
   compilar:
     needs: elegir
     if: github.event_name != 'schedule' || needs.elegir.outputs.base != needs.elegir.outputs.fijada
-    uses: blairq/broadcast-appliance/.github/workflows/ci.yml@4dd8116d4a73098c67588ce87d7e483085800890
+    uses: blairq/broadcast-appliance/.github/workflows/ci.yml@d316030294b74f67075a2dae059e53f16e034c20
     with:
       base: ${{ needs.elegir.outputs.base }}
       version_archivo: version.json
