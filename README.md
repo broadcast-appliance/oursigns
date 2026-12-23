@@ -2,6 +2,18 @@
 
 La ventana de quien maneja las pantallas y los carteles de un lugar.
 
+![Al abrir: elegís una plantilla o seguís con lo guardado.](capturas/inicio.png)
+
+*Al abrir: elegís una plantilla o seguís con lo guardado.*
+
+![Trabajando: lo que se ve y lo propio del oficio, en una pantalla.](capturas/trabajo.png)
+
+*Trabajando: lo que se ve y lo propio del oficio, en una pantalla.*
+
+![Los temas: se cambian con un toque.](capturas/temas.png)
+
+*Los temas: se cambian con un toque.*
+
 Es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance): el mismo motor,
 con una ventana hecha para ese trabajo y solo lo que hace falta. Trae las plantillas de:
 
