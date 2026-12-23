@@ -66,12 +66,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/oursigns.git
+git clone https://github.com/broadcast-appliance/senaletica.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../oursigns/BASE)"
+git checkout "$(cat ../senaletica/BASE)"
 make deps
-make app VERSION_ARCHIVO=../oursigns/version.json BUILD_DIR=build/oursigns
+make app VERSION_ARCHIVO=../senaletica/version.json BUILD_DIR=build/senaletica
 ```
 
 Estos comandos son para Mac. La
