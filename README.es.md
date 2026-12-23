@@ -1,6 +1,6 @@
 [English](README.md) · **Español**
 
-<h1 align="center">Broadcast Appliance Señalética</h1>
+<h1 align="center">OurSigns</h1>
 
 <p align="center">
   <strong>Cambiá un cartel en todos los televisores a la vez.</strong><br>
@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.png" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
 </p>
 
-Subió el precio y el cartel sigue mostrando el de ayer. Con Señalética lo cambiás una vez, desde el escritorio, y las
+Subió el precio y el cartel sigue mostrando el de ayer. Con OurSigns lo cambiás una vez, desde el escritorio, y las
 pantallas lo siguen.
 
 ## Qué podés hacer
@@ -34,6 +34,10 @@ pantallas lo siguen.
 
 ## Arrancá con un cartel armado, no con una pantalla vacía
 
+<p align="center">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+</p>
+
 | Plantilla | Para cuándo |
 |---|---|
 | **Pantallas del lugar** | Carteles, avisos y QR en los televisores |
@@ -46,7 +50,7 @@ funcionando.
 Cuatro temas cambian todo el aspecto con un clic: Aeropuerto, Clínica, Café y Pantalla.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.png" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
 </p>
 
 Para que los carteles sigan andando, la computadora tiene que quedar prendida y en la misma red que los
@@ -62,12 +66,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/senaletica.git
+git clone https://github.com/broadcast-appliance/oursigns.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../senaletica/BASE)"
+git checkout "$(cat ../oursigns/BASE)"
 make deps
-make app VERSION_ARCHIVO=../senaletica/version.json BUILD_DIR=build/senaletica
+make app VERSION_ARCHIVO=../oursigns/version.json BUILD_DIR=build/oursigns
 ```
 
 Estos comandos son para Mac. La
@@ -83,7 +87,7 @@ herramientas hacen falta antes y los pasos para Windows.
 
 ## Cómo está hecho
 
-Señalética es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
+OurSigns es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
 libre de producción en vivo. Usa el mismo motor y muestra solo lo que hace falta para este trabajo. Este
 repositorio guarda los ajustes de la versión; el código del programa, y el lugar para avisar de problemas o
 colaborar, es el repositorio principal. Los archivos de acá se generan desde ahí, así que los cambios van allá.

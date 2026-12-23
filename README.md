@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Señalética</h1>
+<h1 align="center">OurSigns</h1>
 
 <p align="center">
   <strong>Change a sign on every TV at once.</strong><br>
@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
-The price went up and the sign still shows yesterday's. With Señalética you change it once, at your desk, and the
+The price went up and the sign still shows yesterday's. With OurSigns you change it once, at your desk, and the
 screens follow.
 
 ## What you can do
@@ -34,6 +34,10 @@ screens follow.
 
 ## Start from a sign, not from a blank screen
 
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+</p>
+
 | Template | When to use it |
 |---|---|
 | **Screens around the place** | Signs, notices and QR codes on the TVs |
@@ -45,7 +49,7 @@ Five steps take you from the images to the screens: prepare, screens, QR codes, 
 Four themes change the whole look with one click: Airport, Clinic, Café and Screen.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 The computer has to stay on, and on the same network as the TVs, for the signs to keep running.
@@ -60,12 +64,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/senaletica.git
+git clone https://github.com/broadcast-appliance/oursigns.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../senaletica/BASE)"
+git checkout "$(cat ../oursigns/BASE)"
 make deps
-make app VERSION_ARCHIVO=../senaletica/version.json BUILD_DIR=build/senaletica
+make app VERSION_ARCHIVO=../oursigns/version.json BUILD_DIR=build/oursigns
 ```
 
 These commands are for a Mac. The
@@ -81,7 +85,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Señalética is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurSigns is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.
