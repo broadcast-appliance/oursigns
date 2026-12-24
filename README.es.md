@@ -3,8 +3,8 @@
 <h1 align="center">OurSigns</h1>
 
 <p align="center">
-  <strong>Cambiá un cartel en todos los televisores a la vez.</strong><br>
-  Menús, avisos y códigos QR en las pantallas de tu local, consultorio o centro cultural, desde una computadora.
+  <strong>Cambiá un precio en todos los televisores a la vez.</strong><br>
+  Precios, avisos, turnos y códigos QR en las pantallas de tu local o consultorio, desde la computadora o el teléfono.
 </p>
 
 <p align="center">
@@ -17,18 +17,25 @@
   <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
-Subió el precio y el cartel sigue mostrando el de ayer. Con OurSigns lo cambiás una vez, desde el escritorio, y las
-pantallas lo siguen.
+Subió el precio y el cartel sigue mostrando el de ayer. Con OurSigns lo cambiás una vez, también desde el teléfono
+mientras atendés, y las pantallas lo siguen en segundos.
 
 ## Qué podés hacer
 
-- **Mandar carteles a los televisores que ya tenés.** Encuentra los Chromecast de tu red, y también usa los
-  monitores enchufados a la computadora.
-- **Mostrar algo distinto en cada pantalla.** El menú en el mostrador, la agenda en la entrada, un aviso en el
-  pasillo.
-- **Cambiar un precio o un texto en segundos.** Editás el texto del cartel, no un archivo de diseño.
-- **Sumar códigos QR.** Para el menú, un formulario o tus redes. Probalos con un celular antes de imprimirlos.
-- **Pasar tus videos e imágenes.** En el orden que elijas.
+- **Cargar tus precios una sola vez.** Pegás la lista como la tengas. Después cambiás uno, o subís todos un
+  porcentaje y ves cómo quedan antes de confirmar.
+- **Cambiar los precios de todos tus locales de una vez.** Los tenés en una planilla compartida y cada local los toma
+  solo.
+- **Dejar que los horarios vayan solos.** El desayuno se va a las 12 y entra el almuerzo. Un precio nuevo puede
+  empezar mañana a las 8.
+- **Marcar lo que se terminó.** Figura agotado hoy y mañana vuelve solo.
+- **Avisar algo en todas las pantallas.** «Hoy cerramos a las 14». Se saca solo cuando vos digas.
+- **Llamar turnos con sonido.** Un número y a dónde ir, bien grande, y también en voz alta. Nunca un nombre.
+- **Mostrar algo distinto en cada pantalla.** Las listas y tus fotos en el mostrador, los turnos en la espera, un video o un
+  vivo de YouTube en el salón.
+- **Enterarte si una tele no contesta.** Aparece en rojo en la computadora y en el teléfono, y si querés te llega un
+  mensaje. Con varios locales, los ves todos desde uno.
+- **Usar los televisores que ya tenés.** Con su navegador, con un Chromecast o enchufados a la computadora.
 - **Pedir lo que necesitás con tus palabras.** «Subí todos los precios un 5 por ciento», «Avisá que cerramos a las
   14». El asistente incluido lo hace.
 
@@ -44,7 +51,7 @@ pantallas lo siguen.
 | **Menú y precios** | Se cambia un precio y listo |
 | **Sala de espera** | Turnos, avisos y videos |
 
-Cinco pasos te llevan desde las imágenes hasta las pantallas: preparar, pantallas, códigos QR, carteles y
+Cinco pasos te llevan desde los precios hasta las pantallas: preparar, pantallas, códigos QR, carteles y
 funcionando.
 
 Cuatro temas cambian todo el aspecto con un clic: Aeropuerto, Clínica, Café y Pantalla.
@@ -53,8 +60,9 @@ Cuatro temas cambian todo el aspecto con un clic: Aeropuerto, Clínica, Café y 
   <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
 </p>
 
-Para que los carteles sigan andando, la computadora tiene que quedar prendida y en la misma red que los
-televisores.
+Si la computadora se apaga, cada pantalla prendida sigue con lo último que recibió y cumple sus horarios. Para cambiar
+algo, o para que una tele vuelva después de apagarse, la computadora tiene que estar prendida y en la misma red.
+Los videos de YouTube y el Chromecast necesitan internet.
 
 ## Probalo
 
