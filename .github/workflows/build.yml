@@ -56,7 +56,7 @@ jobs:
   build:
     needs: choose
     if: github.event_name != 'schedule' || needs.choose.outputs.base != needs.choose.outputs.pinned
-    uses: blairq/broadcast-appliance/.github/workflows/ci.yml@dab1feab7445983753519f0dc2a6dd518c712a31
+    uses: blairq/broadcast-appliance/.github/workflows/ci.yml@18ee8963e7dd525c86c56d049047ee6191d8a41e
     with:
       base: ${{ needs.choose.outputs.base }}
       version_archivo: version.json
